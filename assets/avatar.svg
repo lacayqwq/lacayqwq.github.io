@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 156" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>Audio and video drive the facial motion of a digital avatar</title>
+<rect width="360" height="156" rx="10" fill="#f3f5fc"/>
+<g stroke="#386899" stroke-width="3"><path d="M25 44v6m7-11v16m7-26v36m7-27v18m7-15v12m7-30v48m7-37v26m7-20v14m7-17v20m7-29v38m7-29v20m7-14v8"/>
+<rect x="36" y="83" width="53" height="37" rx="5"/><path d="m89 95 14-8v29l-14-8m-59-19c-5 0-5 6-5 6v28q0 7 6 7h44"/></g>
+<path d="m54 94 12 8-12 7Z" fill="#386899"/>
+<path d="M116 47h9q12 0 12 15v30q0 12-12 12h-9m21-27h33m-8-7 8 7-8 7" stroke="#95aeca" stroke-width="2.5"/>
+<g stroke="#8096c7" stroke-width="2.5"><path d="M196 48V26h24m76 0h24v22m0 60v22h-24m-76 0h-24v-22"/></g>
+<path d="M215 61q1-43 43-43t43 43l-8 37-20 28-15 6-15-6-20-28Z" fill="#e6edf9" stroke="#4472a5" stroke-width="2.6"/>
+<g stroke="#9bafd0" stroke-width="1.4"><path d="m215 61 28-29 15 24 15-24 28 29-26 8 18 29-35-11-35 11 18-29Zm8 37 20 7 15 27 15-27 20-7m-52-29 17 18 17-18-17-13Zm2 36 15-18 15 18-15 10Z"/></g>
+<g stroke="#234e7e" stroke-width="2.6"><path d="M225 68q12-11 24 0-12 7-24 0Zm42 0q12-11 24 0-12 7-24 0Zm-9 3-4 15 7 1"/><path d="M242 104q16-5 32 0-16 15-32 0Z" fill="#fff"/></g>
+<g fill="#138f99"><circle cx="241" cy="69" r="3.5"/><circle cx="275" cy="69" r="3.5"/><circle cx="258" cy="87" r="3.5"/><circle cx="242" cy="104" r="3.5"/><circle cx="274" cy="104" r="3.5"/><circle cx="223" cy="98" r="3"/><circle cx="293" cy="98" r="3"/></g></svg>

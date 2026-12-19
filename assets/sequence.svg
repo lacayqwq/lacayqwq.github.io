@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 156" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>Modeling a sequence of ad interactions to predict a conversion</title>
+<rect width="360" height="156" rx="10" fill="#f2f6fc"/>
+<g stroke="#95aeca" stroke-width="2"><path d="M37 70H168m-7-5 7 5-7 5M227 70h30m-7-5 7 5-7 5"/>
+<path d="M178 45l40 25-40 25m40-50-40 25 40 25m-40-50h40m-40 25h40m-40 25h40" stroke="#a5bad9"/></g>
+<g stroke="#255996" stroke-width="2.8" fill="#fff">
+<circle cx="33" cy="70" r="18"/><circle cx="80" cy="70" r="18"/><circle cx="127" cy="70" r="18"/></g>
+<g stroke="#255996" stroke-width="2.2">
+<path d="M22 70Q33 56 44 70Q33 84 22 70Z"/><circle cx="33" cy="70" r="3" fill="#255996"/>
+<path d="m73 61 15 8-6 2 4 7-4 2-4-7-4 4Z" fill="#d8e8ff"/>
+<path d="M116 62h4l3 11h11l3-8h-16m5 13h.4m6 0h.4"/></g>
+<g fill="#3765a0"><circle cx="178" cy="45" r="6"/><circle cx="178" cy="70" r="6"/><circle cx="178" cy="95" r="6"/></g>
+<g fill="#158b93"><circle cx="218" cy="45" r="6"/><circle cx="218" cy="70" r="6"/><circle cx="218" cy="95" r="6"/></g>
+<path d="M274 87a32 32 0 1 1 54 0" stroke="#d4dfeb" stroke-width="9"/>
+<path d="M274 87a32 32 0 0 1 46-43" stroke="#158b93" stroke-width="9"/>
+<path d="m301 70 15-19" stroke="#234e7e" stroke-width="4"/><circle cx="301" cy="70" r="5" fill="#234e7e"/>
+<g font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#355476" text-anchor="middle"><text x="80" y="129">Event sequence</text><text x="198" y="129">Model</text><text x="301" y="129">Prediction</text></g></svg>
